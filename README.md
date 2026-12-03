@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Alaa Samir
+Software engineering student (IT, software track) focused on full-stack web development.
 
-<!--
-**ahmedalaasamir831-cell/ahmedalaasamir831-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I work with
+MongoDB, Express, Angular, Node.js, JavaScript, HTML/CSS, Java, C
 
-Here are some ideas to get you started:
+## Projects
+- **UniConnect**: a university social platform (team project, MEAN stack).
+- **Task Manager**: a full-stack task manager with a Node.js backend and a web frontend.
+- **SPEMS**: an academic project.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Training
+MEAN-Stack training, NTI. AI Ambassadors course.
+
+## Contact
+LinkedIn: https://www.linkedin.com/in/alaa-samir-ahmed
