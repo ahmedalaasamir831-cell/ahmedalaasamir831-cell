@@ -1,16 +1,12 @@
 # Hi, I'm Alaa Samir 👋
-Software engineering student (IT, software track) building full-stack web apps ✨
+Junior Full-Stack Developer building web apps and websites for small businesses.
 
 ## 🧰 What I work with
-MongoDB · Express · Angular · Node.js · JavaScript · HTML/CSS · Java · C
+React · Node.js · Express · MySQL · Angular · MongoDB · JavaScript · HTML/CSS · Java
 
 ## 🚀 Projects
-- 🎓 **UniConnect**: a university social platform (team project, MEAN stack)
-- ✅ **[Task Manager](https://github.com/ahmedalaasamir831-cell/task-manager-mean-stack)**: a full-stack task manager with a Node.js backend and a web frontend
-- 📘 **SPEMS**: an academic project
-
-## 🎯 Training
-MEAN-Stack training, NTI · AI Ambassadors course
+- 🎓 **[UniConnect](https://github.com/ahmedalaasamir831-cell/uniconnect-fullstack)**: a university social platform (team project). React, Node.js, Express, MySQL. API: [uniconnect-backend](https://github.com/ahmedalaasamir831-cell/uniconnect-backend)
+- ✅ **[Task Manager](https://github.com/ahmedalaasamir831-cell/task-manager-mean-stack)**: full-stack task manager with a Node.js backend and a web frontend
 
 ## 💌 Let's connect
-[LinkedIn](https://www.linkedin.com/in/alaa-samir-ahmed) · [Portfolio](https://ahmedalaasamir831-cell.github.io/)
+[Portfolio](https://ahmedalaasamir831-cell.github.io/) · [LinkedIn](https://www.linkedin.com/in/alaa-samir-ahmed) · ahmedalaasamir831@gmail.com
